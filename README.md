@@ -2,13 +2,13 @@
 
 Projeto de Estudo usando para o desafio da DIO.
 
-📌 Contexto e Problema de Negócio
+## 📌 Contexto e Problema de Negócio
 
 As instituições financeiras perdem milhões anualmente devido a transações fraudulentas. O grande desafio técnico deste projeto é o extremo desbalanceamento dos dados: num universo de centenas de milhares de transações, uma fração minúscula (0.17%) representa uma fraude real.
 
 O objetivo deste projeto foi construir um pipeline de Machine Learning robusto, focado em isolar estas anomalias e maximizar a deteção de fraudes (Recall), minimizando simultaneamente os Falsos Positivos para evitar o bloqueio indevido de cartões de clientes legítimos.
 
-🗂️ O Dataset
+## 🗂️ O Dataset
 
 Fonte: Base de dados original de transações europeias (fornecida via Kaggle / TensorFlow).
 
@@ -18,7 +18,7 @@ Características: 28 variáveis transformadas por PCA (V1 a V28) por motivos de 
 
 Desbalanceamento: Apenas 492 fraudes (0.172%).
 
-🛠️ Stack Tecnológico
+## 🛠️ Stack Tecnológico
 
 Linguagem: Python
 
@@ -30,7 +30,7 @@ Machine Learning: Scikit-Learn (Regressão Logística, Pipelines), XGBoost
 
 Explicabilidade de IA: SHAP
 
-🧠 Arquitetura da Solução e Metodologia
+## 🧠 Arquitetura da Solução e Metodologia
 
 O projeto foi desenvolvido seguindo as melhores práticas de Engenharia de Dados e Ciência de Dados:
 
@@ -46,7 +46,7 @@ Modelo Campeão (XGBoost): Implementação do algoritmo XGBoost utilizando o par
 
 Explicabilidade da "Caixa Preta": Utilização da biblioteca SHAP (SHapley Additive exPlanations) para interpretar o modelo XGBoost, permitindo entender exatamente qual o peso numérico que cada variável teve na decisão de classificar uma transação específica como fraude.
 
-📊 Impacto e Conclusões
+## 📊 Impacto e Conclusões
 
 A transição de um modelo base (focado em Acurácia) para um modelo otimizado (XGBoost focado em Recall) provou que o tratamento adequado de dados desbalanceados é o fator mais crítico em deteção de anomalias.
 
